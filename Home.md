@@ -1,0 +1,1 @@
+This wiki is primarily notes on trying development versions of `vpython-jupyter` for now.
