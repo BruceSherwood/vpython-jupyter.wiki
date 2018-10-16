@@ -1,6 +1,6 @@
 **The instructions here assume you are using conda.** Instructions based on `pipenv` or `virtualenv` would be great to have -- consider adding them!
 
-Creating an environment is essentially a creating copy of your python installation that you will use for some purpose, like testing vpython. Testing out new code in a separate, dedicated environment ensures you do not accidentally mess up the python you work in day-to-day. 
+Creating an environment is essentially creating copy of your python installation that you will use for some purpose, like testing vpython. Testing out new code in a separate, dedicated environment ensures you do not accidentally mess up the python you work in day-to-day. 
 
 1. Create a new environment with all of the dependencies of vpython (but vpython itself) installed. In this example the environment is named `vpython-dev` but you can call it anything you want: 
 
