@@ -1,3 +1,5 @@
+### We anticipate releasing 7.5.0 early in the week of Feb 18
+
 ## `conda` users
 
 1. Create a new environment (just in case so goes badly wrong): 
